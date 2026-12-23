@@ -1,0 +1,9 @@
+version: 2
+updates:
+  # web/ usa Bun: sin esta entrada, Dependabot lo trata como npm y falla al no poder actualizar bun.lock.
+  - package-ecosystem: bun
+    directory: /web
+    schedule: {interval: weekly}
+    groups:  # cada pareja está fijada a la misma versión y debe subir junta
+      next: {patterns: [next, eslint-config-next]}
+      react: {patterns: [react, react-dom]}
