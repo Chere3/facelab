@@ -18,7 +18,7 @@ dependencies = [
     "pyyaml>=6.0.3",
     "torch>=2.14.0",
     "torchvision>=0.29.0",
-    "transformers>=5.16.1",
+    "transformers>=5.25.0",
     "uvicorn[standard]>=0.52.4",
 ]
 
